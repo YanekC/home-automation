@@ -11,18 +11,18 @@
 
 - name: Create directory yanck/Z2M
   ansible.builtin.file:
-    path: "{{ gros_disque_path }}/z2m/data"
+    path: "{{ grosse_usb_path }}/z2m/data"
     state: directory
 - name: Copy conf
   ansible.builtin.copy:
     src: ../files/config/configuration.yaml
-    dest: "{{ gros_disque_path }}/z2m/data"
+    dest: "{{ grosse_usb_path }}/z2m/data"
     #Because Z2M can update the config file itself, we risk losing data
     force: false
 - name: Copy secrets
   ansible.builtin.copy:
     src: ../secrets/secret.yaml
-    dest: "{{ gros_disque_path }}/z2m/data"
+    dest: "{{ grosse_usb_path }}/z2m/data"
     force: true
 
 - name: Tear down Z2M services

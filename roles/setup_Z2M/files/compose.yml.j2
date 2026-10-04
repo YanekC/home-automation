@@ -5,7 +5,7 @@ services:
     restart: unless-stopped
     image: koenkk/zigbee2mqtt
     volumes:
-      - {{gros_disque_path}}/z2m/data:/app/data
+      - {{grosse_usb_path}}/z2m/data:/app/data
       - /run/udev:/run/udev:ro
       - /etc/localtime:/etc/localtime:ro
     ports:
